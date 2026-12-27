@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/hero_banner_v2.jpg" alt="Talal Ahmed — Mechanical & Aerospace Engineering Student" width="75%" />
-</p>
+# Talal Ahmed
 
 <p align="center">
   <a href="https://www.linkedin.com/in/talal-ahmed3135/">
