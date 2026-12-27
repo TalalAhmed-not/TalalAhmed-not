@@ -39,7 +39,7 @@ I lead structural engineering for **Neues Fliegen e.V.** (3.5 m competition & hu
 
 <p align="center">
   <a href="https://github.com/TalalAhmed-not/antigravity-cad-fea-pipeline">
-    <img src="assets/pipeline_architecture.jpg" alt="Antigravity Autonomous CAD-FEA-Notion Pipeline" width="95%" />
+    <img src="assets/pipeline_architecture.png" alt="Antigravity Autonomous CAD-FEA-Notion Pipeline" width="95%" />
   </a>
 </p>
 
