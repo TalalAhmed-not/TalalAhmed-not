@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero_banner.jpg" alt="Talal Ahmed — Mechanical & Aerospace Structures Engineer" width="100%" />
+  <img src="assets/hero_banner_v2.jpg" alt="Talal Ahmed — Mechanical & Aerospace Structures Engineer" width="100%" />
 </p>
 
 <p align="center">
